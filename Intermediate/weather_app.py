@@ -3,7 +3,7 @@
 import requests
 
 # Enter your API key
-API_KEY="cfe5dcf216cbc705e79d448226a0ca5d"
+API_KEY="YOUR_API_KEY"
 
 # Ask user for city name
 city = input("Enter city name: ")
